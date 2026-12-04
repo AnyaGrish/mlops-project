@@ -1,0 +1,12 @@
+pandas
+scikit-learn
+boto3
+fastapi
+uvicorn
+pytest
+httpx
+mlflow
+streamlit
+matplotlib
+seaborn
+jupyter
