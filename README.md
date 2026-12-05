@@ -18,13 +18,14 @@
 ## Настройка S3
 Для работы скриптов и Docker-контейнеров необходимо задать переменные окружения. В корне проекта создала файл `.env` и прописала в нем:
 
+```
 S3_ENDPOINT=https://storage.yandexcloud.net
 S3_BUCKET=mlops26-course-bucket
 S3_KEY=prepared/listings.csv
 AWS_ACCESS_KEY_ID=свой_ключ
 AWS_SECRET_ACCESS_KEY=свой_секретный_ключ
 AWS_DEFAULT_REGION=ru-central1
-
+```
 ## Docker
 Запуск обучения и API:
 1. Создала файл `.env` с ключами:
@@ -34,8 +35,8 @@ AWS_DEFAULT_REGION=ru-central1
 3. API будет доступен по адресу `http://localhost:8000`.
 
 ### Пример запроса к API (предсказание цены)
-```bash
-curl -X POST http://localhost:8000/predict \
+```
+curl -X POST http://localhost:8000/predict \ 
 -H "Content-Type: application/json" \
 -d '{
   "latitude": 51.5111,
@@ -49,3 +50,8 @@ curl -X POST http://localhost:8000/predict \
   "property_type": "Entire rental unit",
   "room_type": "Entire home/apt"
 }'
+```
+
+Ответ API:
+
+{"predicted_price":240.93}%
