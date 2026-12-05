@@ -9,4 +9,3 @@ mlflow
 streamlit
 matplotlib
 seaborn
-jupyter
