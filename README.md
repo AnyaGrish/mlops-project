@@ -1,26 +1,34 @@
-# mlops-project
-Курсовой проект ML/DLOps. 
+# Airbnb MLOps
+
+Курсовой проект ML/DLOps по предсказанию цены на жилье. 
 Данные: Inside Airbnb. 
-Задача: чтение CSV из S3.
+Задача: чтение CSV из S3, обучение модели и создание API для предсказаний.
 
-## Структура
+## Структура проекта
 - `01_read_data.ipynb` — ноутбук с функциями чтения данных из S3.
-### Переменные окружения (S3)
-Для работы скриптов и Docker-контейнеров необходимо задать переменные окружения с доступами к S3 (Яндекс Облако):
+- `02_pipeline.ipynb` — ноутбук с созданием sklearn Pipeline и обучением модели.
+- `src/train.py` — скрипт для обучения модели внутри Docker.
+- `src/api.py` — FastAPI приложение для получения предсказаний.
+- `Dockerfile.train` — инструкция для сборки контейнера обучения.
+- `Dockerfile.api` — инструкция для сборки контейнера API.
+- `compose.yaml` — файл для запуска обоих контейнеров.
 
-- `S3_ENDPOINT` — адрес хранилища (например, `https://storage.yandexcloud.net`)
-- `S3_BUCKET` — имя бакета (например, `mlops26-course-bucket`)
-- `S3_KEY` — путь к файлу в бакете (например, `prepared/listings.csv`)
-- `AWS_ACCESS_KEY_ID` — идентификатор ключа доступа (KEY_ID)
-- `AWS_SECRET_ACCESS_KEY` — секретный ключ (ACCESS_KEY)
-- `AWS_DEFAULT_REGION` — регион (например, `ru-central1`)
+## Настройка S3
+Для работы скриптов и Docker-контейнеров необходимо задать переменные окружения. В корне проекта создала файл `.env` и прописала в нем:
+
+S3_ENDPOINT=https://storage.yandexcloud.net
+S3_BUCKET=mlops26-course-bucket
+S3_KEY=prepared/listings.csv
+AWS_ACCESS_KEY_ID=свой_ключ
+AWS_SECRET_ACCESS_KEY=свой_секретный_ключ
+AWS_DEFAULT_REGION=ru-central1
 
 ## Docker
 Запуск обучения и API:
-1. Создайте файл `.env` с ключами:
+1. Создала файл `.env` с ключами:
    AWS_ACCESS_KEY_ID=...
    AWS_SECRET_ACCESS_KEY=...
-2. Запустите: `docker compose up --build`
+2. Запустила: `docker compose up --build`
 3. API будет доступен по адресу `http://localhost:8000`.
 
 ### Пример запроса к API (предсказание цены)
