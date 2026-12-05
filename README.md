@@ -14,3 +14,28 @@
 - `AWS_ACCESS_KEY_ID` — идентификатор ключа доступа (KEY_ID)
 - `AWS_SECRET_ACCESS_KEY` — секретный ключ (ACCESS_KEY)
 - `AWS_DEFAULT_REGION` — регион (например, `ru-central1`)
+
+## Docker
+Запуск обучения и API:
+1. Создайте файл `.env` с ключами:
+   AWS_ACCESS_KEY_ID=...
+   AWS_SECRET_ACCESS_KEY=...
+2. Запустите: `docker compose up --build`
+3. API будет доступен по адресу `http://localhost:8000`.
+
+### Пример запроса к API (предсказание цены)
+```bash
+curl -X POST http://localhost:8000/predict \
+-H "Content-Type: application/json" \
+-d '{
+  "latitude": 51.5111,
+  "longitude": -0.1982,
+  "accommodates": 2,
+  "bathrooms": 1.0,
+  "bedrooms": 1.0,
+  "beds": 1.0,
+  "minimum_nights": 4.0,
+  "neighbourhood_cleansed": "Kensington and Chelsea",
+  "property_type": "Entire rental unit",
+  "room_type": "Entire home/apt"
+}'
