@@ -121,17 +121,16 @@ class FakeModel:
 
 
 def test_predict_endpoint(monkeypatch):
-    import importlib
+    
     import sys
 
-    if "app" in sys.modules:
-        del sys.modules["app"]
+    if "api" in sys.modules:
+        del sys.modules["api"]
+    import api as api_module
 
-    import app as app_module
+    monkeypatch.setattr(api_module, "model", FakeModel())
 
-    monkeypatch.setattr(app_module, "load_model", lambda: FakeModel())
-
-    client = TestClient(app_module.app)
+    client = TestClient(api_module.app)
     payload = {
         "latitude": 51.5,
         "longitude": -0.1,
@@ -147,4 +146,5 @@ def test_predict_endpoint(monkeypatch):
     response = client.post("/predict", json=payload)
     assert response.status_code == 200
     data = response.json()
-    assert "prediction" in data
+    assert "predicted_price" in data
+    assert isinstance(data["predicted_price"], float)
