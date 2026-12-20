@@ -122,11 +122,7 @@ class FakeModel:
 
 
 def test_predict_endpoint(monkeypatch):
-    import importlib.util
-
-    spec = importlib.util.spec_from_file_location("api", ROOT / "src" / "api.py")
-    api_module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(api_module)
+    from src import api as api_module
 
     monkeypatch.setattr(api_module, "model", FakeModel())
 
