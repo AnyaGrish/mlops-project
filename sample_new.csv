@@ -1,0 +1,201 @@
+latitude,longitude,accommodates,bathrooms,bedrooms,beds,minimum_nights,neighbourhood_cleansed,property_type,room_type,predicted_price
+51.448365,-0.15918,1,2.9,1.0,2.0,21.0,Hackney,Entire home,Entire home/apt,145.88
+51.470033,-0.044711,6,2.1,4.0,3.0,22.0,Hackney,Entire rental unit,Entire home/apt,205.9
+51.624849,-0.110427,1,0.8,1.0,2.0,14.0,Camden,Entire home,Private room,146.74
+51.502305,0.094651,2,2.7,0.0,3.0,26.0,Hackney,Entire home,Private room,108.95
+51.594629,-0.262477,4,1.7,1.0,5.0,12.0,Hackney,Entire rental unit,Private room,220.78
+51.483884,-0.13505,5,0.9,1.0,3.0,24.0,Westminster,Entire rental unit,Private room,226.4
+51.386198,0.050216,2,0.9,0.0,1.0,6.0,Hackney,Entire rental unit,Entire home/apt,221.84
+51.598082,-0.186379,4,2.2,2.0,2.0,8.0,Westminster,Entire rental unit,Entire home/apt,161.21
+51.352462,0.015117,5,0.6,1.0,4.0,16.0,Camden,Entire rental unit,Private room,173.33
+51.379433,-0.146887,4,1.2,3.0,3.0,17.0,Hackney,Entire home,Private room,209.99
+51.55073,0.091991,3,0.8,2.0,3.0,22.0,Camden,Entire home,Entire home/apt,195.66
+51.598908,0.053412,1,1.6,2.0,3.0,9.0,Hackney,Entire rental unit,Entire home/apt,164.25
+51.657875,-0.179472,4,1.5,2.0,2.0,26.0,Westminster,Entire home,Entire home/apt,115.24
+51.409035,0.008077,6,1.8,0.0,3.0,10.0,Camden,Entire home,Entire home/apt,184.56
+51.34429,-0.165257,5,1.2,3.0,4.0,16.0,Hackney,Entire rental unit,Private room,223.16
+51.682419,-0.057455,7,0.6,0.0,5.0,28.0,Camden,Entire rental unit,Private room,132.1
+51.361769,-0.036608,1,2.0,3.0,4.0,16.0,Hackney,Entire rental unit,Private room,205.55
+51.379067,0.031838,1,1.4,4.0,5.0,20.0,Camden,Entire home,Private room,193.26
+51.416532,-0.29022,4,2.1,3.0,5.0,27.0,Hackney,Entire home,Entire home/apt,210.01
+51.511757,-0.211937,2,0.8,2.0,1.0,29.0,Camden,Entire home,Entire home/apt,214.88
+51.65313,-0.015233,5,0.5,1.0,2.0,15.0,Hackney,Entire home,Entire home/apt,152.22
+51.604218,-0.074591,7,1.1,4.0,2.0,13.0,Westminster,Entire rental unit,Entire home/apt,115.32
+51.583263,-0.101758,3,1.6,1.0,1.0,6.0,Westminster,Entire rental unit,Private room,158.66
+51.370072,-0.277916,4,1.5,2.0,1.0,16.0,Westminster,Entire home,Entire home/apt,215.57
+51.443073,-0.16069,5,2.5,3.0,4.0,27.0,Hackney,Entire rental unit,Entire home/apt,158.32
+51.491362,0.04604,2,1.4,4.0,2.0,15.0,Westminster,Entire rental unit,Private room,152.24
+51.35897,-0.287643,7,1.8,4.0,1.0,11.0,Westminster,Entire rental unit,Private room,107.15
+51.409372,-0.141426,2,2.0,0.0,2.0,4.0,Hackney,Entire rental unit,Entire home/apt,250.11
+51.423333,0.078059,6,0.6,4.0,2.0,12.0,Camden,Entire rental unit,Entire home/apt,213.03
+51.35091,-0.279648,5,1.8,0.0,1.0,7.0,Westminster,Entire rental unit,Private room,210.8
+51.520096,-0.000118,1,1.4,2.0,1.0,29.0,Westminster,Entire rental unit,Private room,218.71
+51.582011,-0.196955,6,1.6,4.0,4.0,16.0,Westminster,Entire home,Private room,203.07
+51.327973,0.046644,2,0.8,3.0,5.0,4.0,Hackney,Entire home,Entire home/apt,170.23
+51.492449,-0.001573,5,2.5,4.0,3.0,2.0,Camden,Entire home,Entire home/apt,173.45
+51.612884,0.054282,7,2.9,1.0,4.0,25.0,Hackney,Entire home,Entire home/apt,162.9
+51.599196,-0.21363,7,0.6,1.0,5.0,28.0,Westminster,Entire home,Private room,285.39
+51.626029,-0.087483,7,2.0,1.0,5.0,23.0,Camden,Entire rental unit,Private room,202.24
+51.479296,0.011708,4,2.4,1.0,1.0,4.0,Westminster,Entire home,Private room,161.45
+51.628223,-0.20172,4,1.2,3.0,5.0,3.0,Camden,Entire home,Private room,198.62
+51.396301,-0.207701,3,2.5,2.0,1.0,6.0,Camden,Entire home,Private room,139.57
+51.444324,-0.289127,7,2.1,3.0,1.0,22.0,Hackney,Entire rental unit,Entire home/apt,240.18
+51.370542,0.083406,4,2.8,2.0,3.0,23.0,Camden,Entire rental unit,Entire home/apt,153.56
+51.486994,-0.015993,6,3.0,1.0,4.0,25.0,Hackney,Entire home,Private room,200.04
+51.456824,-0.045776,3,0.6,0.0,1.0,3.0,Camden,Entire home,Entire home/apt,222.64
+51.396371,-0.002402,6,1.6,2.0,2.0,5.0,Westminster,Entire home,Entire home/apt,195.39
+51.600712,-0.087355,2,1.9,4.0,2.0,27.0,Hackney,Entire home,Entire home/apt,183.78
+51.425539,-0.109546,6,0.9,4.0,2.0,27.0,Camden,Entire rental unit,Entire home/apt,180.43
+51.409122,-0.120187,1,1.3,1.0,5.0,22.0,Westminster,Entire rental unit,Private room,177.74
+51.352356,-0.043824,1,3.0,2.0,2.0,4.0,Hackney,Entire home,Private room,156.93
+51.475529,-0.219386,3,0.5,3.0,2.0,2.0,Hackney,Entire home,Private room,162.02
+51.421186,0.055223,4,1.6,3.0,1.0,2.0,Westminster,Entire rental unit,Entire home/apt,239.18
+51.447709,0.024701,5,2.6,0.0,1.0,21.0,Hackney,Entire rental unit,Entire home/apt,175.66
+51.394399,-0.160175,3,1.3,2.0,1.0,25.0,Hackney,Entire rental unit,Entire home/apt,148.57
+51.605262,-0.068556,1,1.7,0.0,3.0,19.0,Hackney,Entire rental unit,Entire home/apt,159.35
+51.672001,-0.243589,3,2.9,0.0,3.0,8.0,Westminster,Entire home,Private room,224.01
+51.499173,0.088938,4,1.7,3.0,3.0,22.0,Camden,Entire rental unit,Private room,207.02
+51.557199,0.061157,4,0.8,0.0,5.0,2.0,Camden,Entire home,Private room,202.41
+51.646869,0.068759,5,0.6,1.0,3.0,25.0,Camden,Entire rental unit,Entire home/apt,169.7
+51.699532,-0.167135,2,2.9,2.0,1.0,26.0,Camden,Entire home,Private room,202.93
+51.545407,-0.232346,5,1.2,3.0,2.0,21.0,Camden,Entire rental unit,Entire home/apt,154.26
+51.655912,-0.215291,5,1.8,2.0,2.0,26.0,Camden,Entire home,Entire home/apt,169.62
+51.663443,-0.263999,6,0.7,0.0,5.0,17.0,Hackney,Entire home,Private room,218.79
+51.616581,-0.251956,4,1.6,3.0,2.0,14.0,Camden,Entire home,Entire home/apt,214.97
+51.484373,-0.271478,6,2.8,4.0,1.0,10.0,Westminster,Entire home,Entire home/apt,140.72
+51.332462,0.095929,2,1.8,4.0,4.0,27.0,Westminster,Entire home,Private room,145.78
+51.306322,-0.270377,5,2.9,3.0,3.0,21.0,Hackney,Entire home,Entire home/apt,184.35
+51.49088,-0.246983,1,1.1,2.0,1.0,6.0,Hackney,Entire rental unit,Private room,249.05
+51.497726,0.030902,1,1.8,4.0,4.0,28.0,Camden,Entire rental unit,Entire home/apt,103.38
+51.462945,-0.067904,7,2.6,2.0,2.0,2.0,Westminster,Entire rental unit,Private room,191.13
+51.527267,0.009767,4,1.6,0.0,5.0,18.0,Hackney,Entire rental unit,Entire home/apt,124.96
+51.520865,-0.047635,5,1.2,4.0,5.0,6.0,Westminster,Entire home,Entire home/apt,154.63
+51.634645,0.05287,5,2.6,1.0,2.0,20.0,Camden,Entire rental unit,Private room,165.42
+51.343463,-0.044613,5,1.5,4.0,3.0,12.0,Westminster,Entire rental unit,Entire home/apt,163.18
+51.390071,-0.09115,2,1.8,1.0,3.0,13.0,Westminster,Entire home,Private room,158.65
+51.617202,-0.0149,2,2.9,4.0,4.0,20.0,Hackney,Entire rental unit,Entire home/apt,180.29
+51.639135,-0.121043,1,1.0,2.0,1.0,22.0,Camden,Entire rental unit,Private room,158.59
+51.69793,-0.161574,7,1.3,2.0,2.0,12.0,Westminster,Entire home,Private room,121.5
+51.649165,-0.112939,2,0.6,1.0,1.0,29.0,Camden,Entire home,Entire home/apt,211.19
+51.65596,-0.232114,5,1.5,4.0,4.0,15.0,Westminster,Entire home,Entire home/apt,210.11
+51.425739,0.018629,4,1.0,0.0,1.0,5.0,Camden,Entire home,Private room,213.73
+51.460665,-0.195718,2,2.2,2.0,3.0,1.0,Camden,Entire home,Private room,118.37
+51.407234,-0.238587,3,1.0,1.0,4.0,6.0,Camden,Entire home,Entire home/apt,191.96
+51.54252,-0.201459,1,2.2,2.0,5.0,21.0,Hackney,Entire rental unit,Entire home/apt,207.04
+51.675522,0.036828,2,1.2,1.0,2.0,16.0,Westminster,Entire home,Private room,138.75
+51.437856,-0.167919,1,1.4,3.0,1.0,10.0,Westminster,Entire rental unit,Private room,180.37
+51.522801,-0.02558,6,1.4,1.0,4.0,14.0,Camden,Entire rental unit,Entire home/apt,175.35
+51.41852,0.042564,4,2.3,0.0,1.0,25.0,Hackney,Entire home,Entire home/apt,253.69
+51.36792,-0.268902,7,1.7,0.0,1.0,17.0,Camden,Entire home,Private room,256.98
+51.378074,0.00601,4,1.4,3.0,5.0,2.0,Westminster,Entire rental unit,Entire home/apt,113.43
+51.323178,-0.176934,2,2.6,1.0,5.0,2.0,Hackney,Entire home,Entire home/apt,279.76
+51.679717,-0.213351,5,1.9,1.0,4.0,14.0,Camden,Entire home,Private room,143.39
+51.461152,-0.024439,7,1.0,3.0,5.0,12.0,Westminster,Entire home,Entire home/apt,219.23
+51.633648,0.063919,4,2.8,1.0,1.0,25.0,Camden,Entire rental unit,Private room,218.82
+51.572532,-0.181992,1,1.4,1.0,1.0,17.0,Westminster,Entire home,Entire home/apt,140.17
+51.376768,-0.072466,3,0.6,1.0,2.0,22.0,Hackney,Entire rental unit,Private room,199.73
+51.370185,-0.184066,7,1.7,1.0,1.0,17.0,Westminster,Entire home,Entire home/apt,175.7
+51.624795,-0.078286,4,0.8,3.0,5.0,11.0,Camden,Entire rental unit,Private room,202.17
+51.405885,-0.051255,7,1.1,2.0,1.0,20.0,Camden,Entire home,Entire home/apt,189.23
+51.665314,-0.055866,4,2.4,4.0,3.0,19.0,Westminster,Entire rental unit,Entire home/apt,227.85
+51.356022,-0.050581,1,0.8,3.0,5.0,21.0,Camden,Entire rental unit,Private room,183.02
+51.571083,-0.245968,7,2.5,0.0,4.0,6.0,Westminster,Entire rental unit,Private room,173.29
+51.62579,-0.022584,6,2.8,1.0,2.0,19.0,Camden,Entire home,Private room,223.84
+51.394103,-0.0301,6,2.0,1.0,3.0,9.0,Hackney,Entire rental unit,Entire home/apt,203.22
+51.410483,-0.026965,7,2.3,2.0,3.0,23.0,Hackney,Entire home,Entire home/apt,209.27
+51.685808,-0.270372,2,2.3,1.0,4.0,24.0,Westminster,Entire rental unit,Private room,153.42
+51.405839,-0.121264,7,3.0,4.0,3.0,19.0,Westminster,Entire rental unit,Private room,138.19
+51.471983,-0.136386,2,1.4,1.0,2.0,28.0,Camden,Entire home,Entire home/apt,157.29
+51.473006,-0.265315,7,0.9,2.0,4.0,16.0,Hackney,Entire home,Private room,155.17
+51.401214,-0.211053,2,1.8,0.0,5.0,1.0,Hackney,Entire rental unit,Private room,211.45
+51.610316,-0.123615,4,1.8,4.0,3.0,18.0,Westminster,Entire rental unit,Private room,219.04
+51.60874,-0.002837,6,0.9,4.0,1.0,23.0,Westminster,Entire rental unit,Private room,173.79
+51.451327,-0.205175,1,2.0,3.0,3.0,3.0,Westminster,Entire home,Private room,237.24
+51.63405,0.0319,1,0.5,1.0,5.0,4.0,Westminster,Entire home,Private room,234.74
+51.38523,-0.081681,6,2.8,0.0,5.0,8.0,Camden,Entire rental unit,Private room,189.74
+51.301722,0.004169,1,1.2,3.0,3.0,25.0,Hackney,Entire home,Private room,147.12
+51.528467,-0.110978,5,0.6,2.0,1.0,16.0,Westminster,Entire rental unit,Private room,243.02
+51.697631,-0.100322,7,0.8,4.0,3.0,29.0,Hackney,Entire rental unit,Entire home/apt,177.56
+51.315458,-0.052112,5,1.1,3.0,5.0,26.0,Camden,Entire home,Private room,185.05
+51.383199,0.071188,4,1.2,2.0,5.0,17.0,Camden,Entire home,Private room,166.42
+51.507566,-0.103275,3,0.6,4.0,1.0,20.0,Hackney,Entire rental unit,Private room,144.41
+51.623976,-0.088537,5,1.2,4.0,2.0,10.0,Westminster,Entire home,Private room,121.25
+51.335617,-0.059201,5,1.0,2.0,3.0,3.0,Hackney,Entire rental unit,Entire home/apt,205.31
+51.458094,-0.004994,4,1.4,0.0,1.0,12.0,Westminster,Entire home,Private room,148.66
+51.59883,-0.27126,2,1.5,0.0,5.0,18.0,Camden,Entire rental unit,Entire home/apt,302.38
+51.448617,-0.093725,5,1.3,2.0,1.0,6.0,Hackney,Entire rental unit,Entire home/apt,136.56
+51.375535,-0.107363,6,1.3,2.0,4.0,7.0,Camden,Entire rental unit,Entire home/apt,129.7
+51.378198,0.068674,5,0.7,0.0,5.0,1.0,Westminster,Entire home,Private room,200.41
+51.46402,-0.102597,1,0.6,0.0,4.0,22.0,Camden,Entire home,Private room,241.17
+51.491767,-0.112672,5,1.0,3.0,4.0,27.0,Camden,Entire rental unit,Private room,182.58
+51.644726,0.08488,6,2.4,3.0,2.0,24.0,Westminster,Entire home,Entire home/apt,202.89
+51.556901,-0.119769,2,3.0,0.0,5.0,12.0,Hackney,Entire home,Entire home/apt,106.26
+51.576161,-0.227646,6,2.8,2.0,3.0,18.0,Westminster,Entire rental unit,Private room,152.9
+51.693195,-0.213234,4,1.8,0.0,1.0,28.0,Camden,Entire home,Entire home/apt,137.06
+51.464737,-0.261925,4,1.8,3.0,2.0,18.0,Camden,Entire home,Private room,104.2
+51.461342,-0.299773,6,1.3,4.0,2.0,9.0,Westminster,Entire rental unit,Private room,184.68
+51.669339,-0.127222,4,2.4,4.0,3.0,10.0,Hackney,Entire rental unit,Private room,90.29
+51.39835,0.007697,4,2.4,2.0,2.0,22.0,Camden,Entire rental unit,Entire home/apt,127.11
+51.591926,-0.006613,3,2.6,3.0,3.0,13.0,Westminster,Entire home,Entire home/apt,158.51
+51.601829,-0.28714,7,2.7,4.0,3.0,25.0,Camden,Entire home,Entire home/apt,146.75
+51.339115,-0.072007,7,1.6,3.0,2.0,26.0,Camden,Entire rental unit,Private room,195.86
+51.487293,-0.238287,1,2.4,2.0,4.0,2.0,Camden,Entire rental unit,Entire home/apt,192.22
+51.380225,0.076431,6,2.5,3.0,2.0,21.0,Hackney,Entire rental unit,Private room,215.75
+51.37415,-0.233054,1,1.3,2.0,4.0,11.0,Camden,Entire rental unit,Entire home/apt,210.1
+51.485531,-0.049344,3,2.8,4.0,2.0,16.0,Hackney,Entire rental unit,Entire home/apt,225.63
+51.415772,-0.169505,7,0.7,2.0,5.0,8.0,Camden,Entire rental unit,Entire home/apt,179.92
+51.618424,-0.043375,2,3.0,4.0,2.0,11.0,Camden,Entire home,Private room,192.14
+51.663042,-0.135097,3,2.4,0.0,1.0,10.0,Westminster,Entire rental unit,Private room,200.46
+51.621088,0.003857,2,0.7,0.0,1.0,2.0,Camden,Entire home,Entire home/apt,185.67
+51.406412,-0.207728,6,2.1,0.0,5.0,23.0,Westminster,Entire rental unit,Private room,164.11
+51.409654,0.062317,4,0.6,2.0,5.0,5.0,Hackney,Entire rental unit,Private room,166.7
+51.401891,-0.099916,5,2.4,3.0,2.0,11.0,Hackney,Entire home,Private room,147.3
+51.354015,0.002437,7,2.5,1.0,4.0,6.0,Hackney,Entire home,Private room,196.86
+51.677519,0.039892,4,2.0,0.0,3.0,5.0,Hackney,Entire home,Entire home/apt,176.24
+51.460819,0.099531,6,2.6,4.0,1.0,11.0,Westminster,Entire home,Entire home/apt,153.47
+51.389876,-0.210422,1,0.7,3.0,3.0,27.0,Westminster,Entire rental unit,Private room,153.51
+51.638668,-0.185243,2,1.2,3.0,4.0,28.0,Hackney,Entire rental unit,Entire home/apt,131.58
+51.459678,-0.199827,7,1.5,2.0,5.0,12.0,Camden,Entire home,Entire home/apt,219.15
+51.314047,-0.194851,7,0.6,2.0,5.0,15.0,Westminster,Entire home,Entire home/apt,183.14
+51.364777,-0.067022,5,1.6,0.0,1.0,29.0,Westminster,Entire home,Private room,145.49
+51.5557,0.097409,3,1.2,0.0,2.0,7.0,Hackney,Entire home,Entire home/apt,212.34
+51.613162,0.096111,2,1.5,4.0,3.0,28.0,Camden,Entire rental unit,Entire home/apt,157.58
+51.384374,-0.089291,6,1.6,1.0,1.0,4.0,Westminster,Entire rental unit,Private room,123.74
+51.666958,-0.044389,6,2.7,3.0,3.0,7.0,Hackney,Entire rental unit,Entire home/apt,220.85
+51.640399,0.043988,2,1.2,3.0,1.0,10.0,Westminster,Entire home,Entire home/apt,158.52
+51.639352,0.073173,5,2.7,1.0,1.0,2.0,Camden,Entire home,Entire home/apt,163.64
+51.391064,-0.218456,5,1.6,1.0,1.0,24.0,Westminster,Entire rental unit,Entire home/apt,181.65
+51.320214,-0.088583,4,1.3,3.0,2.0,25.0,Camden,Entire home,Private room,225.7
+51.646969,0.033135,7,1.8,0.0,4.0,12.0,Camden,Entire home,Private room,180.8
+51.42232,-0.178719,1,1.5,2.0,1.0,25.0,Hackney,Entire rental unit,Entire home/apt,132.04
+51.547567,-0.124076,2,1.1,4.0,5.0,23.0,Camden,Entire rental unit,Private room,201.76
+51.603987,0.094248,1,1.8,3.0,2.0,24.0,Westminster,Entire home,Private room,160.6
+51.351317,0.094019,5,0.9,3.0,1.0,24.0,Westminster,Entire home,Private room,255.52
+51.612335,0.062443,5,1.4,0.0,2.0,17.0,Westminster,Entire rental unit,Private room,179.96
+51.675405,0.019379,7,1.9,0.0,4.0,4.0,Camden,Entire rental unit,Private room,90.6
+51.59135,-0.192348,4,1.5,1.0,1.0,27.0,Westminster,Entire rental unit,Entire home/apt,194.29
+51.476489,-0.17166,2,2.6,1.0,1.0,18.0,Camden,Entire home,Entire home/apt,257.78
+51.650671,-0.081087,4,1.1,0.0,5.0,27.0,Hackney,Entire rental unit,Private room,243.04
+51.510983,-0.075689,1,2.9,4.0,3.0,28.0,Hackney,Entire home,Private room,253.24
+51.597908,-0.097799,5,2.5,0.0,2.0,6.0,Camden,Entire rental unit,Private room,139.21
+51.628202,-0.045332,5,2.9,3.0,4.0,12.0,Hackney,Entire rental unit,Entire home/apt,216.49
+51.599741,-0.136671,7,2.6,2.0,5.0,6.0,Hackney,Entire rental unit,Entire home/apt,151.12
+51.415142,-0.00033,3,0.9,3.0,2.0,2.0,Camden,Entire home,Private room,188.97
+51.347138,-0.16658,3,1.8,1.0,3.0,29.0,Hackney,Entire rental unit,Entire home/apt,129.08
+51.395335,-0.167729,1,0.9,1.0,1.0,27.0,Westminster,Entire home,Private room,154.22
+51.50115,-0.24911,3,2.5,3.0,2.0,28.0,Hackney,Entire rental unit,Private room,152.95
+51.502111,-0.224515,4,2.0,1.0,3.0,26.0,Westminster,Entire home,Private room,215.94
+51.533058,0.040208,6,1.2,3.0,1.0,19.0,Hackney,Entire rental unit,Entire home/apt,212.03
+51.458041,-0.121487,6,2.8,0.0,5.0,16.0,Hackney,Entire rental unit,Private room,191.07
+51.614757,-0.208853,1,0.8,0.0,5.0,29.0,Camden,Entire home,Private room,125.98
+51.665262,0.003736,2,1.9,3.0,2.0,17.0,Westminster,Entire home,Private room,167.53
+51.39869,-0.078408,4,2.3,3.0,2.0,19.0,Camden,Entire home,Private room,150.16
+51.594609,-0.291538,3,0.6,0.0,1.0,7.0,Camden,Entire rental unit,Entire home/apt,214.79
+51.571189,-0.173455,1,2.0,4.0,3.0,22.0,Hackney,Entire home,Private room,227.13
+51.509236,-0.229199,6,2.5,0.0,1.0,24.0,Hackney,Entire rental unit,Private room,222.26
+51.375412,-0.037651,6,0.7,4.0,2.0,20.0,Camden,Entire home,Private room,149.79
+51.618093,-0.189988,4,1.8,3.0,3.0,15.0,Hackney,Entire home,Private room,70.42
+51.684251,-0.274021,3,1.1,4.0,4.0,6.0,Camden,Entire home,Entire home/apt,109.32
+51.588735,-0.278026,6,2.2,4.0,3.0,1.0,Camden,Entire home,Private room,236.87
+51.667144,-0.067309,1,0.8,1.0,2.0,19.0,Hackney,Entire home,Entire home/apt,163.95
+51.693674,-0.291311,4,2.8,3.0,4.0,20.0,Hackney,Entire home,Entire home/apt,149.97
