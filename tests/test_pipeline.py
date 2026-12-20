@@ -112,7 +112,6 @@ def test_pipeline_save_load(tmp_path):
     preds_after = loaded.predict(X)
     assert np.array_equal(preds_before, preds_after)
 
-
 # 4. Тест POST /predict через FastAPI TestClient
 
 class FakeModel:
@@ -121,12 +120,7 @@ class FakeModel:
 
 
 def test_predict_endpoint(monkeypatch):
-    
-    import sys
-
-    if "api" in sys.modules:
-        del sys.modules["api"]
-    import api as api_module
+    from src import api as api_module
 
     monkeypatch.setattr(api_module, "model", FakeModel())
 
