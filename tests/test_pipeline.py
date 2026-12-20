@@ -14,7 +14,8 @@ from sklearn.preprocessing import OneHotEncoder, StandardScaler
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
 # Вспомогательные данные и функции
 
 
@@ -121,7 +122,11 @@ class FakeModel:
 
 
 def test_predict_endpoint(monkeypatch):
-    import src.api as api_module
+    import importlib.util
+
+    spec = importlib.util.spec_from_file_location("api", ROOT / "src" / "api.py")
+    api_module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(api_module)
 
     monkeypatch.setattr(api_module, "model", FakeModel())
 
