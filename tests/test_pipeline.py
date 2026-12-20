@@ -11,9 +11,10 @@ from sklearn.ensemble import RandomForestRegressor
 from sklearn.impute import SimpleImputer
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
+import sys
+from pathlib import Path
 
-
-
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 # Вспомогательные данные и функции
 
 
@@ -120,7 +121,7 @@ class FakeModel:
 
 
 def test_predict_endpoint(monkeypatch):
-    from src import api as api_module
+    import src.api as api_module
 
     monkeypatch.setattr(api_module, "model", FakeModel())
 
